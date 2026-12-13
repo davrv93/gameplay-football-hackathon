@@ -1,3 +1,11 @@
+# Hackathon Ready Set Go! · JMD Learning
+
+**Jugar en el navegador:** https://jmd-learn.online/hackathon-futbol/ (copia en GitHub Pages: https://davrv93.github.io/gameplay-football-hackathon/)
+
+Italia vs Perú, el penal de Baggio de 1994, «Gol Benchips», de sol a lluvia y narración. La versión web se compila con `wasm/build.sh` (Emscripten); la rama `gh-pages` guarda la compilación. Controles: flechas (mover), S (pase), D (tiro), E (correr), Q (cambiar de jugador), Enter (elegir y pausa), Esc (volver).
+
+---
+
 ## Gameplay Football
 Football game, a fork of discontinued [GameplayFootball](https://github.com/BazkieBumpercar/GameplayFootball) written by [Bastiaan Konings Schuiling](http://www.properlydecent.com/).
 
