@@ -118,6 +118,8 @@ Decisión del usuario (13-12, 16:35): port real del juego C++ a WebAssembly, sab
 | E11-A3 | Cinemática sin radar | el radar se oculta en penal, cortes tras el gol, repetición y 1994 | Ninguna toma cinemática lleva el radar encima | ⬜ Pendiente de captura | |
 | E11-A4 | Italia vs Perú y camiseta BAGGIO | equipos, emblemas y uniforme; pateador con BAGGIO y el 10 | Carga y marcador con ITA y PER; se lee BAGGIO en la espalda | 🔄 En curso (otro agente) | |
 
+Publicación (13-12, 18:45): https://jmd-learn.online/hackathon-futbol/ y https://davrv93.github.io/gameplay-football-hackathon/ probadas en Chrome sin ventana, 0 errores; en la de jmd-learn corre Baggio 1994 con Italia vs Perú. E11-A4 ✅ (carga con ITALIA y PERÚ, marcador ITA/PER, BAGGIO 10 en la espalda). E10-A7 ✅. Pendiente: oír la narración dentro del juego en un navegador real.
+
 ## Puntos de control
 - `puntos_de_control/cp0_base_mac.patch` (13-12): base que compila y corre en Mac, más arnés de prueba.
 - `puntos_de_control/cp1_pasto_vallas_publico.patch` (13-12): pasto, vallas LED, anillo, público animado, cielo. Las texturas se regeneran con `tools/.venv/bin/python tools/assets.py all`.
